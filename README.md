@@ -34,6 +34,13 @@ jupyter notebook inicial.ipynb
 
 O arquivo `cancelamentos.csv` precisa estar na mesma pasta do notebook.
 
+Com o notebook aberto, use **Run All** (ou execute célula por célula, de cima para baixo). O notebook está dividido em quatro partes:
+
+1. **Abrir e preparar os dados**: carrega a base, remove a coluna de ID e as linhas vazias.
+2. **Análise inicial**: mostra quantos clientes cancelaram e a taxa de cancelamento.
+3. **Análise detalhada**: um gráfico para cada coluna, comparando quem cancelou e quem ficou.
+4. **Conclusões e impacto**: confere os três fatores de risco e mostra quanto a taxa cai sem eles.
+
 ## Principais insights
 
 Taxa de cancelamento por tipo de contrato:
