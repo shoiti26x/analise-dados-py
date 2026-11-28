@@ -57,3 +57,11 @@ Taxa de cancelamento por tipo de contrato:
 - Após filtrar a base removendo esses três fatores de risco (contrato mensal, mais de 4 ligações, mais de 20 dias de atraso), a taxa de cancelamento cai de **56,8% para 18,4%**, mostrando que esses três pontos concentram a maior parte do problema.
 
 > 🚧 Projeto em desenvolvimento.
+
+## Ações recomendadas
+
+| Fator de risco | Ação sugerida |
+|---|---|
+| Contrato mensal | Oferecer desconto para migrar para o plano trimestral ou anual |
+| Mais de 4 ligações ao call center | Criar um alerta a partir da 3ª ligação para o time de sucesso do cliente agir antes |
+| Mais de 20 dias de atraso | Contato preventivo e opções de renegociação a partir de 15 dias de atraso |
