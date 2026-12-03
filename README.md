@@ -13,10 +13,13 @@ Uma empresa com alta taxa de clientes inativos precisava entender por que os cli
 - Identifica os perfis de cliente com maior propensão a cancelar
 
 ## Tecnologias usadas
-- Python
-- Pandas
-- Plotly
-- Jupyter Notebook
+
+| Tecnologia | Uso no projeto |
+|---|---|
+| Python | Linguagem principal |
+| Pandas | Leitura, limpeza e análise dos dados |
+| Plotly | Gráficos interativos de cada coluna em relação ao cancelamento |
+| Jupyter Notebook | Execução da análise passo a passo, com os resultados ao lado do código |
 
 ## Estrutura
 | Arquivo | Descrição |
