@@ -25,6 +25,7 @@ Uma empresa com alta taxa de clientes inativos precisava entender por que os cli
 | Arquivo | Descrição |
 |---|---|
 | `inicial.ipynb` | Notebook com toda a análise |
+| `analise.py` | Script com o resumo dos resultados no terminal |
 | `cancelamentos.csv` | Base de clientes usada na análise |
 | `requirements.txt` | Bibliotecas necessárias para rodar o projeto |
 | `.gitignore` | Arquivos temporários que não vão para o GitHub |
@@ -43,6 +44,16 @@ Com o notebook aberto, use **Run All** (ou execute célula por célula, de cima 
 2. **Análise inicial**: mostra quantos clientes cancelaram e a taxa de cancelamento.
 3. **Análise detalhada**: um gráfico para cada coluna, comparando quem cancelou e quem ficou.
 4. **Conclusões e impacto**: confere os três fatores de risco e mostra quanto a taxa cai sem eles.
+
+### Resumo rápido, sem Jupyter
+
+Para ver só os números principais direto no terminal, sem abrir o notebook:
+
+```bash
+python analise.py
+```
+
+Ele mostra a taxa de cancelamento geral, a taxa por tipo de contrato, os fatores de risco e quanto a taxa cairia sem eles.
 
 ## Principais insights
 
