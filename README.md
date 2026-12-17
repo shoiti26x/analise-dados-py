@@ -1,5 +1,7 @@
 # Análise de Cancelamento de Clientes (Churn Analysis)
 
+[![Testes](https://github.com/shoiti26x/analise-dados-py/actions/workflows/testes.yml/badge.svg)](https://github.com/shoiti26x/analise-dados-py/actions/workflows/testes.yml)
+
 ## Sobre o projeto
 Análise de dados em Python de uma base de 50 mil clientes, identificando os principais motivos de cancelamento (churn) e apontando ações para reduzir esse número.
 
@@ -26,6 +28,7 @@ Uma empresa com alta taxa de clientes inativos precisava entender por que os cli
 |---|---|
 | `inicial.ipynb` | Notebook com toda a análise |
 | `analise.py` | Script com o resumo dos resultados no terminal |
+| `tests/` | Testes automatizados das funções do `analise.py` |
 | `cancelamentos.csv` | Base de clientes usada na análise |
 | `requirements.txt` | Bibliotecas necessárias para rodar o projeto |
 | `.gitignore` | Arquivos temporários que não vão para o GitHub |
